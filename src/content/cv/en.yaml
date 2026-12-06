@@ -1,51 +1,58 @@
 name: Artem Isaev
+title: Digital Product & Brand Designer
+summary: I design brand identities and digital products, including responsive websites, Telegram Mini Apps, and operational workspaces. For Fidenta, I connected its visual system to distinct paths for investors and property owners. For its management workspace, I turned a service-request process into an interactive prototype with five roles. My operations background helps me design for the workflow behind the screen.
 contacts:
   - label: GitHub
     url: https://github.com/sweeded3
-title: Digital Product & Brand Designer
-summary: I design websites, visual identities, and interfaces. I like taking an idea far enough to test how it works in a real workflow. My portfolio focuses on what I designed, why I made those choices, and what came out of them.
 skills:
-  - group: Design
+  - group: Brand & Visual Systems
     items:
-      - Brand identity
-      - Web design
-      - Responsive interfaces
-      - Interactive prototypes
-      - Figma
-      - Illustrator
-      - Photoshop
-  - group: Creative and technical practice
+      - Identity concepts and logo design
+      - Typography, color, and visual guidelines
+      - Brand adaptation for web, presentations, and Telegram
+  - group: Web & UI Design
     items:
-      - Audio and video editing
-      - Generative graphics
-      - Workflow automation
+      - Information architecture and navigation
+      - Responsive layouts, grids, and Auto Layout
+      - Figma components, variants, and states
+      - Property cards and interactive presentations
+  - group: Product UX
+    items:
+      - User flows and screen transitions
+      - Role-based workspaces
+      - Forms, status flows, and activity history
+      - Interactive prototypes and scenario testing with demo data
+  - group: Prototyping & Graphics
+    items:
+      - Figma and interactive HTML prototypes
+      - Vector artwork and SVG in Illustrator
+      - Image preparation and retouching in Photoshop
+achievements:
+  - "Fidenta: developed the visual direction and designed a responsive site. Created separate paths for investors and owners and structured property cards around the original challenge, the team’s work, and the outcome."
+  - "Management Workspace: designed for five roles. In the pilot, tenants submit requests, dispatchers assign them, managers track overdue work, and owners see a property-level summary. The workflow was browser-tested with demo data."
+  - "KIT Logistics: progressed from controller to shift lead, managing teams of up to 50. Helped roll out VoiceMan by testing real workflows, documenting issues, and passing them to developers."
 experience:
-  - company: The Long Way to Design
-    role: Design shaped by materials, people, and systems
+  - company: Selected design projects
+    role: Brand, web, and interface design
     description:
-      - Working across production and operations taught me to pay attention to what happens after someone clicks a button.
+      - "Samokatim: visual concept, brand mark, and responsive website for a scooter shop. In progress."
+      - "Fluffy Outline: visual direction and customer touchpoints for a grooming brand, including map listings, a landing page, and a bot. In progress."
   - company: Beresta Lab
     role: Design and photo mounting
     description:
-      - Worked on artwork, photography, exhibition and interior presentation, from initial design to production.
-  - company: Ogonyok
-    role: From assistant to network manager
+      - Completed end-to-end work on artwork, photography, exhibitions, and interiors, from design through production. Received the studio’s Master of Design and Photo Mounting distinction.
+  - company: Bus fleet CRM
+    role: Internal systems project
     description:
-      - Progressed through administration into managing a restaurant network.
-  - company: KIT logistics
-    role: From controller to shift lead
+      - Worked with access rules and user states. The system accounted for office and shift assignments and distinguished between staff and contractors.
+  - company: Ogonyok restaurant network
+    role: Administrator → Network Manager
     description:
-      - Led shifts of up to 50 people and helped test and introduce VoiceMan, connecting staff with the implementation team.
-  - company: Internal tools and CRM
-    role: Project work
+      - Progressed from assistant to network manager. I apply that operations experience to products where several people hand off work.
+  - company: The Long Way to Design
+    role: From production to digital products
     description:
-      - Worked on a bus fleet CRM that tracked access, states, and staffing. Also worked with bots and process automation.
-  - company: Underkitchen
-    role: Music practice
-    description:
-      - We run our own studio and write music. Sound, rhythm and space are another medium for design.
+      - Studio work taught me to carry visual decisions through to production. Managing teams and rolling out software taught me to design around how people actually work. I bring both perspectives to websites and applications.
 education:
   - institution: International Banking Institute
-    degree: Business Management
-  - institution: Independent study
-    degree: Web and interface design, including Udaev School materials
+    degree: Business Management; two years of study in Information Technology in Economics
