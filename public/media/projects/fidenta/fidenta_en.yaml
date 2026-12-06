@@ -1,0 +1,26 @@
+title: Fidenta
+role: Brand & web design
+tagline: A digital identity for a commercial property management company
+year: "2026"
+shareable: true
+blocks:
+  - type: image
+    src: /media/projects/fidenta/cover.webp
+    alt: Panorama from the Fidenta website visual system
+    caption: Panorama from the Fidenta website visual system
+  - type: text
+    title: The brief
+    body: "Show the company’s work through the actual stages of commercial property management: selecting, redeveloping, leasing and managing properties. Create distinct entry points for investors and owners."
+  - type: text
+    title: Designing the website
+    body: I built the visual system around a bridge mark, Forum type and platinum accents on deep green. Property cards focus on what the team started with, what changed, and the outcome.
+  - type: image
+    src: /media/projects/fidenta/object.jpg
+    alt: Facade of a property in the Fidenta portfolio
+    caption: Facade of a property in the Fidenta portfolio
+  - type: text
+    title: From website to app
+    body: For Telegram I designed a separate interface around service requests and roles. In the prototype, a tenant files a request, a dispatcher assigns it and a manager sees overdue work. It is a test workflow, not a live client portal.
+  - type: text
+    title: Where it stands
+    body: The project has a working website development version and a browser-tested workflow prototype. Production launch and real requests are outside this scope.

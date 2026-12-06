@@ -1,0 +1,31 @@
+projects:
+  - slug: fidenta
+    name: Фидента
+    role: Айдентика и веб-дизайн
+    description: Айдентика, адаптивный сайт и прототип отдельного кабинета в Telegram.
+    order: 1
+    featured: true
+    theme: emerald
+    media:
+      - type: image
+        src: /media/projects/fidenta/cover.webp
+        alt: Панорама из визуальной системы сайта «Фиденты»
+    links:
+      - label: Читать кейс
+        url: /showcase/fidenta
+        type: product
+  - slug: samokatim
+    name: Самокатим
+    description: В разработке · Айдентика и адаптивный лендинг магазина самокатов.
+    order: 2
+    theme: auto
+  - slug: fluffy-outline
+    name: Пушистый контур
+    description: "В разработке · Бренд для груминга: визуальный язык и цифровые точки контакта."
+    order: 3
+    theme: auto
+  - slug: underkitchen
+    name: Underkitchen
+    description: Творческая практика · Музыкальная студия, звук и монтаж.
+    order: 4
+    theme: auto

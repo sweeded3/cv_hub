@@ -1,0 +1,31 @@
+projects:
+  - slug: fidenta
+    name: Fidenta
+    role: Brand & web design
+    description: A brand identity, responsive website, and a separate Telegram workspace prototype.
+    order: 1
+    featured: true
+    theme: emerald
+    media:
+      - type: image
+        src: /media/projects/fidenta/cover.webp
+        alt: Panorama from the Fidenta website visual system
+    links:
+      - label: Read the case study
+        url: /showcase/fidenta/en
+        type: product
+  - slug: samokatim
+    name: Samokatim
+    description: In progress · Identity and responsive website for a scooter shop.
+    order: 2
+    theme: auto
+  - slug: fluffy-outline
+    name: Fluffy Outline
+    description: In progress · Grooming brand and digital touchpoints.
+    order: 3
+    theme: auto
+  - slug: underkitchen
+    name: Underkitchen
+    description: Creative practice · A music studio, sound and editing.
+    order: 4
+    theme: auto
