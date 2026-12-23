@@ -14,18 +14,3 @@ projects:
       - label: Читать кейс
         url: /showcase/fidenta
         type: product
-  - slug: samokatim
-    name: Самокатим
-    description: В разработке · Айдентика и адаптивный лендинг магазина самокатов.
-    order: 2
-    theme: auto
-  - slug: fluffy-outline
-    name: Пушистый контур
-    description: "В разработке · Бренд для груминга: визуальный язык и цифровые точки контакта."
-    order: 3
-    theme: auto
-  - slug: underkitchen
-    name: Underkitchen
-    description: Творческая практика · Музыкальная студия, звук и монтаж.
-    order: 4
-    theme: auto

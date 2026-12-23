@@ -12,6 +12,6 @@ npm run cv:build
 npm run dev
 ```
 
-Контент: `src/content/cv/` и `src/content/showcase/`. Кейс «Фидента»: `public/media/projects/fidenta/`. Черновики и личные контакты в репозиторий не входят. Остальные проекты помечены текущим статусом.
+Контент: `src/content/cv/` и `src/content/showcase/`. Кейс «Фидента»: `public/media/projects/fidenta/`. Черновики и личные контакты в репозиторий не входят. В портфолио представлен только кейс «Фиденты».
 
 Публикация: GitHub Pages → Source → GitHub Actions. Workflow Deploy CV Hub запускается из `main`. Для полного локального экспорта PDF и OG-изображений нужен Chromium для Playwright.
